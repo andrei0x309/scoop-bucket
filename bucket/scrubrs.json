@@ -1,0 +1,27 @@
+{
+    "version": "0.4.2",
+    "description": "A fast, lightweight Windows file and folder shredder with GUI and CLI modes.",
+    "homepage": "https://github.com/andrei0x309/ScrubRS",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/andrei0x309/ScrubRS/releases/download/v0.4.2/ScrubRS-v0.4.2-windows-x64-portable.zip",
+            "hash": "REPLACE_WITH_SHA256_OF_PORTABLE_ZIP"
+        }
+    },
+    "bin": "ScrubRS.exe",
+    "shortcuts": [
+        [
+            "ScrubRS.exe",
+            "ScrubRS"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/andrei0x309/ScrubRS/releases/download/v$version/ScrubRS-v$version-windows-x64-portable.zip"
+            }
+        }
+    }
+}
